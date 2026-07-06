@@ -2,6 +2,8 @@
 
 Image processing and computer vision helpers built around the Emgu CV wrapper for OpenCV, supporting visual layout and pattern recognition.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
