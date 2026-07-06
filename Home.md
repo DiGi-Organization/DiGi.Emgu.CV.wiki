@@ -1,5 +1,3 @@
-# DiGi.Emgu.CV Wiki
-
 Image processing and computer vision helpers built around the Emgu CV wrapper for OpenCV, supporting visual layout and pattern recognition.
 
 * **Target Framework:** `netstandard2.0`
